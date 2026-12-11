@@ -1,0 +1,21 @@
+# 부동산 세금 가이드 SEO/GEO 정보
+# 사이트: https://tax.informationhot.kr/
+
+## 사이트 주제
+부동산 거래와 보유에 따르는 세금을 정리합니다. 취득세·재산세·양도소득세 계산과 절세 요건을 안내합니다.
+
+## 주요 경로
+- / : 홈 (사이트 소개 및 최신 글)
+- /posts/ : 전체 글 목록
+- /categories/ : 카테고리별 글
+- /tags/ : 태그별 글
+
+## sitemap
+- /sitemap.xml : 전체 글 URL 및 수정일
+- /index.xml : RSS 피드
+
+## SEO/GEO 메타
+- 홈: WebSite + Organization JSON-LD, meta description, og:image 폴백
+- 개별 글: Article + BreadcrumbList JSON-LD
+- canonical 유지
+- 기본 대표 이미지: /og-default.jpg
